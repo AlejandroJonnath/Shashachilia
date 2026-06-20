@@ -1,0 +1,6 @@
+allowBuilds:
+  canvas: true
+  electron: true
+  electron-winstaller: true
+  esbuild: true
+  tesseract.js: true
